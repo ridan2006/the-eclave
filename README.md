@@ -32,13 +32,6 @@
 
 **Why TCP:** Alerts must not be lost or reordered; TCP guarantees reliable, ordered delivery.
 
-## Files
-- `server.py` — multi-client TCP server
-- `client.py` — chat client (role/username validation, 3 attempts, failure handling)
-- `screenshots/` — test and Wireshark screenshots
-- `captures/` — Wireshark capture file
-- `measurements/` — ping and iperf3 results
-
 ## Tests Done
 - **Failure handling:** `/quit`, abrupt disconnect, server-off, empty message, duplicate username (`409`), wrong role/username (3 attempts), private to offline user (`404`)
 - **Wireshark:** 3-way handshake, `CHAT|...` data bytes, FIN/ACK closing
